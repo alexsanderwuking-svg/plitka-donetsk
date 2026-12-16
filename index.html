@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Заголовок и SEO-описание страницы -->
+    <title>ФЭМ ДОНЕЦК — Профессиональная укладка тротуарной плитки (ФЭМ) в Донецке</title>
+    <meta name="description" content="Профессиональная укладка тротуарной плитки (ФЭМ) в Донецке. Подготовка основания с послойным уплотнением виброплитой, установка поребриков и водоотводов.">
+
+    <!-- Подключение шрифтов Inter и Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Подключение Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        slateDark: {
+                            950: '#121215',
+                            900: '#18181b',
+                            800: '#27272a',
+                            700: '#3f3f46',
+                        },
+                        amberBrand: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slateDark-900 text-zinc-100 font-sans antialiased selection:bg-amberBrand-500 selection:text-slateDark-950">
+
+    <!-- =====================================================================
+         1. ШАПКА САЙТА И МОБИЛЬНОЕ МЕНЮ
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-slateDark-950/95 backdrop-blur-md border-b border-slateDark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Логотип -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-amberBrand-500 flex items-center justify-center text-slateDark-950 shadow-lg shadow-amberBrand-500/20 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                            <rect x="3" y="3" width="8" height="8" rx="1.5"/>
+                            <rect x="13" y="3" width="8" height="5" rx="1.5"/>
+                            <rect x="13" y="10" width="8" height="11" rx="1.5"/>
+                            <rect x="3" y="13" width="8" height="8" rx="1.5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-display text-lg font-extrabold tracking-tight text-white leading-none">
+                            ФЭМ <span class="text-amberBrand-500">ДОНЕЦК</span>
+                        </span>
+                        <span class="block text-[11px] text-zinc-400 uppercase tracking-wider mt-1">
+                            Укладка плитки под ключ
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Навигация (ПК) -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-zinc-300">
+                    <a href="#services" class="hover:text-amberBrand-400 transition-colors">Услуги и цены</a>
+                    <a href="#calculator" class="hover:text-amberBrand-400 transition-colors">Калькулятор</a>
+                    <a href="#stages" class="hover:text-amberBrand-400 transition-colors">Этапы работ</a>
+                    <a href="#contacts" class="hover:text-amberBrand-400 transition-colors">Контакты</a>
+                </nav>
+
+                <!-- Телефон и кнопка Telegram (ПК и планшеты) -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://t.me/v1_rc" target="_blank" rel="noopener noreferrer" aria-label="Написать в Telegram"
+                       class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slateDark-800 hover:bg-[#229ED9] text-zinc-200 hover:text-white text-xs font-bold transition-colors">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        <span>Telegram</span>
+                    </a>
+                    <div class="pl-2 text-right">
+                        <a href="tel:+79493836433" class="block text-base font-extrabold text-white hover:text-amberBrand-400 transition-colors">
+                            +7 (949) 383-64-33
+                        </a>
+                        <span class="block text-[11px] text-emerald-400 flex items-center justify-end gap-1.5">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            Донецк • с 8:00 до 21:00
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Кнопка бургер-меню для мобильных -->
+                <button id="mobileMenuBtn" type="button" aria-label="Открыть меню"
+                        class="lg:hidden p-2.5 rounded-xl bg-slateDark-800 text-zinc-200 hover:text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Выпадающее мобильное меню -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-slateDark-900 border-t border-slateDark-800 px-4 pt-3 pb-6 space-y-3">
+            <a href="#services" class="mobile-link block py-2 text-base font-medium text-zinc-200 hover:text-amberBrand-400">Услуги и цены</a>
+            <a href="#calculator" class="mobile-link block py-2 text-base font-medium text-zinc-200 hover:text-amberBrand-400">Калькулятор</a>
+            <a href="#stages" class="mobile-link block py-2 text-base font-medium text-zinc-200 hover:text-amberBrand-400">Этапы работ</a>
+            <a href="#contacts" class="mobile-link block py-2 text-base font-medium text-zinc-200 hover:text-amberBrand-400">Контакты</a>
+            <div class="pt-3 border-t border-slateDark-800 flex flex-wrap items-center justify-between gap-3">
+                <a href="tel:+79493836433" class="text-lg font-extrabold text-amberBrand-400">+7 (949) 383-64-33</a>
+                <a href="https://t.me/v1_rc" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#229ED9] text-white text-sm font-bold">
+                    Написать в Telegram
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. ГЛАВНЫЙ ЭКРАН (HERO)
+    ====================================================================== -->
+    <section class="relative bg-slateDark-950 overflow-hidden border-b border-slateDark-800">
+        <!-- Фоновая декоративная сетка -->
+        <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#f59e0b 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-amberBrand-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Левая текстовая колонка -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Плашка с ключевой ценой -->
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slateDark-800 border border-slateDark-700 text-amberBrand-400 text-xs sm:text-sm font-bold">
+                        <span class="w-2 h-2 rounded-full bg-amberBrand-500"></span>
+                        Укладка тротуарной плитки (ФЭМ) в Донецке от 1 500 руб./м²
+                    </div>
+
+                    <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-[54px] font-black tracking-tight text-white leading-[1.12]">
+                        Профессиональная укладка тротуарной плитки <span class="text-amberBrand-500">(ФЭМ)</span> в Донецке
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-zinc-300 max-w-2xl leading-relaxed">
+                        Подготовка основания по технологии с послойным уплотнением виброплитой и обустройство водоотводов. Работаем по всему Донецку.
+                    </p>
+
+                    <!-- Кнопки действия -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#calculator"
+                           class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 text-slateDark-950 font-extrabold text-base shadow-lg shadow-amberBrand-500/25 transition-all">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                            Рассчитать стоимость
+                        </a>
+                        <a href="#lead-form"
+                           class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 border border-slateDark-700 text-white font-bold text-base transition-all">
+                            <svg class="w-5 h-5 text-amberBrand-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            Оставить заявку
+                        </a>
+                    </div>
+
+                    <!-- Короткие факты -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slateDark-800">
+                        <div>
+                            <div class="text-xl sm:text-2xl font-black text-white">от 35 м²</div>
+                            <div class="text-xs sm:text-sm text-zinc-400">укладка за 1 смену</div>
+                        </div>
+                        <div>
+                            <div class="text-xl sm:text-2xl font-black text-amberBrand-400">По ГОСТ</div>
+                            <div class="text-xs sm:text-sm text-zinc-400">трамбовка слоев</div>
+                        </div>
+                        <div>
+                            <div class="text-xl sm:text-2xl font-black text-white">Донецк</div>
+                            <div class="text-xs sm:text-sm text-zinc-400">все районы города</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка: Схема «пирога» основания -->
+                <div class="lg:col-span-5">
+                    <div class="bg-slateDark-900 border border-slateDark-800 rounded-2xl p-6 sm:p-7 shadow-2xl">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold uppercase tracking-wider text-amberBrand-400">Технология основания</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-slateDark-800 text-xs text-zinc-300 font-medium">Пешеходная / Авто</span>
+                        </div>
+
+                        <h2 class="text-lg font-bold text-white mb-4">Конструкция «пирога» под нагрузку:</h2>
+                        <div class="space-y-2.5 text-sm">
+                            <div class="p-3 rounded-xl bg-amberBrand-500 text-slateDark-950 font-bold flex justify-between items-center">
+                                <span>1. Тротуарная плитка ФЭМ с виброусадкой</span>
+                                <span class="text-xs bg-slateDark-950/15 px-2 py-0.5 rounded-md">60–80 мм</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-zinc-300 text-slateDark-950 font-semibold flex justify-between items-center">
+                                <span>2. Гарцовка (цементно-песчаная смесь)</span>
+                                <span class="text-xs bg-slateDark-950/15 px-2 py-0.5 rounded-md">30–40 мм</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-zinc-600 text-white font-medium flex justify-between items-center">
+                                <span>3. Щебень фр. 20–40 мм с трамбовкой виброплитой</span>
+                                <span class="text-xs bg-black/30 px-2 py-0.5 rounded-md">150–200 мм</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-slateDark-800 border border-dashed border-amberBrand-500/60 text-amberBrand-300 font-medium flex justify-between items-center">
+                                <span>4. Геотекстиль для разделения слоёв</span>
+                                <span class="text-xs bg-amberBrand-500/10 px-2 py-0.5 rounded-md">защита от просадки</span>
+                            </div>
+                            <div class="p-3 rounded-xl bg-slateDark-800 text-zinc-300 flex justify-between items-center">
+                                <span>5. Выемка грунта и планировка с уклоном</span>
+                                <span class="text-xs bg-black/30 px-2 py-0.5 rounded-md">отвод воды</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         2.5. ЗИМНЯЯ АКЦИЯ (РАННЕЕ БРОНИРОВАНИЕ НА ВЕСНУ)
+    ====================================================================== -->
+    <section id="winter-promo" class="py-12 sm:py-16 bg-slateDark-950 border-b border-slateDark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slateDark-900 via-slateDark-900 to-amberBrand-500/15 border border-amberBrand-500/40 p-6 sm:p-10 lg:p-12 shadow-2xl">
+                <!-- Декоративное свечение -->
+                <div class="absolute -right-16 -bottom-16 w-72 h-72 bg-amberBrand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+                <div class="relative grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                    <!-- Левая часть: описание акции -->
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amberBrand-500/15 border border-amberBrand-500/30 text-amberBrand-400 text-xs sm:text-sm font-extrabold">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v18m0-18l-3 3m3-3l3 3m-3 15l-3-3m3 3l3-3M3 12h18M3 12l3-3m-3 3l3 3m15-3l-3-3m3 3l-3 3"/>
+                            </svg>
+                            Зимнее спецпредложение • с 1 декабря по 15 марта
+                        </div>
+
+                        <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-white leading-tight">
+                            Зафиксируйте выгодную цену зимой — <span class="text-amberBrand-400">выйдем на ваш объект первыми весной</span>
+                        </h2>
+
+                        <p class="text-zinc-300 text-sm sm:text-base leading-relaxed">
+                            Оформите предзаказ на укладку тротуарной плитки с 1 декабря по 15 марта, получите персональную скидку на работы и приоритетное место в весеннем графике. Вам не придётся ждать очереди в разгар строительного сезона и переплачивать при весеннем повышении расценок.
+                        </p>
+
+                        <div class="pt-1">
+                            <button type="button" onclick="openPromoModal()"
+                                    class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 text-slateDark-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amberBrand-500/25 transition-all cursor-pointer">
+                                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                </svg>
+                                Забронировать скидку и очередь
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Правая часть: 3 преимущества -->
+                    <div class="lg:col-span-5 space-y-3.5">
+                        <div class="p-4 sm:p-5 rounded-2xl bg-slateDark-950/90 border border-slateDark-800 flex items-start gap-3.5">
+                            <div class="w-9 h-9 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black text-sm flex items-center justify-center shrink-0">
+                                01
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-sm sm:text-base">Скидка на укладку</h3>
+                                <p class="text-xs sm:text-sm text-zinc-400 mt-1">
+                                    Специальное условие при раннем бронировании в зимний период.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 sm:p-5 rounded-2xl bg-slateDark-950/90 border border-slateDark-800 flex items-start gap-3.5">
+                            <div class="w-9 h-9 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black text-sm flex items-center justify-center shrink-0">
+                                02
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-sm sm:text-base">Приоритетный старт весной</h3>
+                                <p class="text-xs sm:text-sm text-zinc-400 mt-1">
+                                    Ваш участок ставится в первую очередь графика сразу с началом сезона.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="p-4 sm:p-5 rounded-2xl bg-slateDark-950/90 border border-slateDark-800 flex items-start gap-3.5">
+                            <div class="w-9 h-9 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black text-sm flex items-center justify-center shrink-0">
+                                03
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-sm sm:text-base">Фиксация стоимости</h3>
+                                <p class="text-xs sm:text-sm text-zinc-400 mt-1">
+                                    Цена за м² закрепляется в договоре и не вырастет к весне.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. «ПИРОГ» ОСНОВАНИЯ (ПЕШЕХОДНАЯ VS АВТО) И ПРЕИМУЩЕСТВА
+    ====================================================================== -->
+    <section class="py-16 sm:py-20 bg-slateDark-900 border-b border-slateDark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-amberBrand-400">Надёжность покрытия</span>
+                <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-white mt-1">
+                    Правильная подготовка основания под любую нагрузку
+                </h2>
+                <p class="text-zinc-400 mt-3 text-base">
+                    Долговечность плитки на 80% зависит от основания. Подбираем конструкцию под конкретные задачи вашего участка в Донецке.
+                </p>
+            </div>
+
+            <!-- Сравнение 2 типов основания -->
+            <div class="grid md:grid-cols-2 gap-6 mb-12">
+                <!-- Карточка: Пешеходная зона -->
+                <div class="bg-slateDark-800/70 border border-slateDark-700 rounded-2xl p-6 sm:p-8">
+                    <div class="flex items-center justify-between gap-4 mb-4">
+                        <h3 class="text-xl font-extrabold text-white">Пешеходная зона и отмостка</h3>
+                        <span class="px-3 py-1 rounded-lg bg-slateDark-900 text-amberBrand-400 text-xs font-bold">от 2 400 руб./м²</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-zinc-300">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-500 font-bold">✓</span>
+                            <span>Выемка грунта и планировка с заданным уклоном для отвода дождевой воды</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-500 font-bold">✓</span>
+                            <span>Укладка геотекстиля для разделения слоёв грунта и подсыпки</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-500 font-bold">✓</span>
+                            <span>Отсыпка и послойное уплотнение основания виброплитой</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-500 font-bold">✓</span>
+                            <span>Гарцовка (цементно-песчаная смесь) и укладка ФЭМ с виброусадкой</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Карточка: Под автомобиль -->
+                <div class="bg-slateDark-800 border-2 border-amberBrand-500/60 rounded-2xl p-6 sm:p-8 relative">
+                    <div class="flex items-center justify-between gap-4 mb-4">
+                        <h3 class="text-xl font-extrabold text-white">Парковка и заезд автомобиля</h3>
+                        <span class="px-3 py-1 rounded-lg bg-amberBrand-500 text-slateDark-950 text-xs font-extrabold">от 3 700 руб./м²</span>
+                    </div>
+                    <ul class="space-y-3 text-sm text-zinc-200">
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-400 font-bold">✓</span>
+                            <span>Углублённая выемка грунта и планировка с уклоном для отвода воды</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-400 font-bold">✓</span>
+                            <span>Геотекстиль повышенной плотности для разделения слоёв</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-400 font-bold">✓</span>
+                            <span>Усиленная подушка из щебня фракции 20–40 мм с послойным уплотнением виброплитой</span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="text-amberBrand-400 font-bold">✓</span>
+                            <span>Гарцовка (цементно-песчаная смесь) и укладка ФЭМ с виброусадкой</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 3 ключевых преимущества -->
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl bg-slateDark-950 border border-slateDark-800">
+                    <div class="w-11 h-11 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Точный отвод воды без луж</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Строго соблюдаем уклоны поверхности и грамотно монтируем водоотводные лотки, чтобы вода не застаивалась на участке и у фундамента.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slateDark-950 border border-slateDark-800">
+                    <div class="w-11 h-11 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Выезд по всем районам Донецка</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Оперативно выезжаем на замер и выполняем работы в любом районе города Донецка — от частных дворов до коммерческих площадок.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slateDark-950 border border-slateDark-800">
+                    <div class="w-11 h-11 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Прозрачная смета до старта</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Детально рассчитываем объём земляных работ, щебня, песка, цемента и самой плитки до начала укладки — без скрытых доплат в процессе.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. ТАБЛИЦА УСЛУГ И ЦЕН
+    ====================================================================== -->
+    <section id="services" class="py-16 sm:py-20 bg-slateDark-950 border-b border-slateDark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-amberBrand-400">Актуальный прайс-лист</span>
+                <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-white mt-1">
+                    Цены на укладку ФЭМ и сопутствующие работы
+                </h2>
+                <p class="text-zinc-400 mt-3 text-base">
+                    Точная стоимость рассчитывается после осмотра участка и зависит от площади, сложности раскладки и состояния грунта.
+                </p>
+            </div>
+
+            <div class="bg-slateDark-900 rounded-2xl border border-slateDark-800 overflow-hidden shadow-xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slateDark-800 text-zinc-300 text-xs sm:text-sm uppercase tracking-wider">
+                                <th class="py-4 px-5 sm:px-6 font-bold">Вид работ</th>
+                                <th class="py-4 px-5 sm:px-6 font-bold text-right whitespace-nowrap">Стоимость</th>
+                                <th class="py-4 px-5 sm:px-6 font-bold text-right hidden sm:table-cell">Заказ</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slateDark-800 text-sm sm:text-base">
+                            <tr class="hover:bg-slateDark-800/40 transition-colors">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Укладка тротуарной плитки (ФЭМ) на готовое основание
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    от 1 500 руб./м²
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Укладка ФЭМ на готовое основание')" class="px-3.5 py-2 rounded-xl bg-slateDark-800 hover:bg-amberBrand-500 text-zinc-200 hover:text-slateDark-950 font-bold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-slateDark-800/40 transition-colors bg-amberBrand-500/5">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Укладка ФЭМ «под ключ» (с нашей плиткой и материалами)
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    от 3 700 руб./м²
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Укладка ФЭМ под ключ (с нашей плиткой и материалами)')" class="px-3.5 py-2 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 text-slateDark-950 font-extrabold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-slateDark-800/40 transition-colors">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Укладка ФЭМ «под ключ» (пешеходная зона, с подготовкой основания)
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    от 2 100 руб./м²
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Укладка ФЭМ под ключ (пешеходная зона)')" class="px-3.5 py-2 rounded-xl bg-slateDark-800 hover:bg-amberBrand-500 text-zinc-200 hover:text-slateDark-950 font-bold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-slateDark-800/40 transition-colors bg-amberBrand-500/5">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Укладка ФЭМ «под ключ» (под легковой автомобиль, усиленное основание)
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    от 2 600 руб./м²
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Укладка ФЭМ под ключ (под легковой автомобиль)')" class="px-3.5 py-2 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 text-slateDark-950 font-extrabold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-slateDark-800/40 transition-colors">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Установка дорожного / садового поребрика
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    1 000 руб./пог. м
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Установка дорожного / садового поребрика')" class="px-3.5 py-2 rounded-xl bg-slateDark-800 hover:bg-amberBrand-500 text-zinc-200 hover:text-slateDark-950 font-bold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-slateDark-800/40 transition-colors">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Демонтаж старого покрытия (плитка, асфальт, бетон)
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    от 350 руб./м²
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Демонтаж старого покрытия')" class="px-3.5 py-2 rounded-xl bg-slateDark-800 hover:bg-amberBrand-500 text-zinc-200 hover:text-slateDark-950 font-bold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+
+                            <tr class="hover:bg-slateDark-800/40 transition-colors">
+                                <td class="py-4 px-5 sm:px-6 font-semibold text-white">
+                                    Установка водоотводных лотков / дождеприёмников
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right font-extrabold text-amberBrand-400 whitespace-nowrap">
+                                    от 800 руб./пог. м
+                                </td>
+                                <td class="py-4 px-5 sm:px-6 text-right hidden sm:table-cell">
+                                    <button type="button" onclick="selectServiceAndScroll('Установка водоотводных лотков / дождеприёмников')" class="px-3.5 py-2 rounded-xl bg-slateDark-800 hover:bg-amberBrand-500 text-zinc-200 hover:text-slateDark-950 font-bold text-xs transition-colors">
+                                        Заказать
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. ИНТЕРАКТИВНЫЙ ОНЛАЙН-КАЛЬКУЛЯТОР
+    ====================================================================== -->
+    <section id="calculator" class="py-16 sm:py-20 bg-slateDark-900 border-b border-slateDark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-amberBrand-400">Онлайн-расчёт</span>
+                <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-white mt-1">
+                    Калькулятор стоимости укладки плитки
+                </h2>
+                <p class="text-zinc-400 mt-2 text-base">
+                    Укажите параметры вашего участка в Донецке, чтобы узнать предварительную стоимость работ.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Панель параметров -->
+                <div class="lg:col-span-7 bg-slateDark-950 border border-slateDark-800 rounded-2xl p-6 sm:p-8 space-y-7">
+                    
+                    <!-- 1. Площадь участка -->
+                    <div>
+                        <div class="flex items-center justify-between gap-4 mb-3">
+                            <label for="areaInput" class="text-sm sm:text-base font-bold text-white">
+                                1. Площадь участка (м²)
+                            </label>
+                            <div class="flex items-center gap-2">
+                                <input type="number" id="areaInput" min="10" max="500" value="50"
+                                       class="w-24 px-3 py-2 rounded-xl bg-slateDark-800 border border-slateDark-700 text-right font-extrabold text-amberBrand-400 text-lg focus:outline-none focus:border-amberBrand-500">
+                                <span class="text-sm font-semibold text-zinc-400">м²</span>
+                            </div>
+                        </div>
+                        <input type="range" id="areaSlider" min="10" max="500" step="1" value="50"
+                               class="w-full h-2.5 bg-slateDark-800 rounded-lg appearance-none cursor-pointer accent-amberBrand-500">
+                        <div class="flex justify-between text-xs text-zinc-500 mt-1.5">
+                            <span>10 м²</span>
+                            <span>150 м²</span>
+                            <span>300 м²</span>
+                            <span>500 м²</span>
+                        </div>
+                    </div>
+
+                    <!-- 2. Выбор типа основания -->
+                    <div>
+                        <span class="block text-sm sm:text-base font-bold text-white mb-3">
+                            2. Вариант укладки и основания
+                        </span>
+                        <div class="grid sm:grid-cols-2 gap-3">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="baseType" value="ready" class="peer sr-only">
+                                <div class="p-4 rounded-xl bg-slateDark-800 border-2 border-slateDark-700 peer-checked:border-amberBrand-500 peer-checked:bg-amberBrand-500/10 transition-all h-full flex flex-col justify-between">
+                                    <div>
+                                        <div class="font-bold text-sm text-white">Только укладка</div>
+                                        <div class="text-xs text-zinc-400 mt-1">На готовое основание</div>
+                                    </div>
+                                    <div class="text-xs font-extrabold text-amberBrand-400 mt-3">1 500 руб./м²</div>
+                                </div>
+                            </label>
+
+                            <label class="cursor-pointer">
+                                <input type="radio" name="baseType" value="car" class="peer sr-only" checked>
+                                <div class="p-4 rounded-xl bg-slateDark-800 border-2 border-slateDark-700 peer-checked:border-amberBrand-500 peer-checked:bg-amberBrand-500/10 transition-all h-full flex flex-col justify-between">
+                                    <div>
+                                        <div class="font-bold text-sm text-white">Под ключ</div>
+                                        <div class="text-xs text-zinc-400 mt-1">С плиткой и материалами</div>
+                                    </div>
+                                    <div class="text-xs font-extrabold text-amberBrand-400 mt-3">3 700 руб./м²</div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- 3. Длина поребрика и демонтаж -->
+                    <div class="space-y-5 pt-2 border-t border-slateDark-800">
+                        <div>
+                            <div class="flex items-center justify-between gap-4 mb-2">
+                                <label for="curbInput" class="text-sm font-bold text-white">
+                                    3. Длина поребрика, пог. м <span class="text-zinc-400 font-normal">(1 000 руб./пог. м)</span>
+                                </label>
+                                <div class="flex items-center gap-2">
+                                    <input type="number" id="curbInput" min="0" max="200" value="20"
+                                           class="w-24 px-3 py-2 rounded-xl bg-slateDark-800 border border-slateDark-700 text-right font-bold text-white focus:outline-none focus:border-amberBrand-500">
+                                    <span class="text-xs text-zinc-400">пог. м</span>
+                                </div>
+                            </div>
+                            <input type="range" id="curbSlider" min="0" max="200" step="1" value="20"
+                                   class="w-full h-2 bg-slateDark-800 rounded-lg appearance-none cursor-pointer accent-amberBrand-500">
+                        </div>
+
+                        <div>
+                            <label class="flex items-center gap-3 p-4 rounded-xl bg-slateDark-800 border border-slateDark-700 cursor-pointer hover:border-slateDark-600 transition-colors">
+                                <input type="checkbox" id="demolitionCheck" class="w-5 h-5 rounded accent-amberBrand-500 cursor-pointer">
+                                <div class="flex-1 flex flex-wrap items-center justify-between gap-2">
+                                    <div>
+                                        <span class="block text-sm font-bold text-white">Демонтаж старого покрытия</span>
+                                        <span class="block text-xs text-zinc-400">Старая плитка, асфальт или бетон</span>
+                                    </div>
+                                    <span class="text-xs font-extrabold text-amberBrand-400">+350 руб./м²</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Карточка с итоговым расчётом -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-slateDark-800 to-slateDark-950 border border-amberBrand-500/40 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                    <div class="text-xs font-bold uppercase tracking-wider text-amberBrand-400 mb-1">Итоговая смета</div>
+                    <h3 class="text-xl font-extrabold text-white mb-6">Предварительный расчёт</h3>
+
+                    <div class="space-y-3.5 text-sm border-b border-slateDark-700 pb-5 mb-5">
+                        <div class="flex justify-between gap-4">
+                            <span class="text-zinc-400">Площадь участка:</span>
+                            <span class="font-bold text-white" id="summaryArea">50 м²</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <span class="text-zinc-400">Тип основания:</span>
+                            <span class="font-bold text-white text-right" id="summaryBase">Под ключ (3 700 руб./м²)</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <span class="text-zinc-400">Стоимость укладки:</span>
+                            <span class="font-bold text-white" id="summaryBaseCost">185 000 руб.</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <span class="text-zinc-400">Поребрик (<span id="summaryCurbMeters">20</span> пог. м):</span>
+                            <span class="font-bold text-white" id="summaryCurbCost">20 000 руб.</span>
+                        </div>
+                        <div class="flex justify-between gap-4">
+                            <span class="text-zinc-400">Демонтаж покрытия:</span>
+                            <span class="font-bold text-white" id="summaryDemoCost">0 руб.</span>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <div class="text-xs text-zinc-400 mb-1">Ориентировочная стоимость работ:</div>
+                        <div class="font-display text-3xl sm:text-4xl font-black text-amberBrand-400" id="totalPriceDisplay">
+                            205 000 руб.
+                        </div>
+                        <p class="text-xs text-zinc-400 mt-2 leading-relaxed">
+                            * Расчёт является предварительным (без учёта стоимости самой плитки). Точную смету зафиксируем после замера участка.
+                        </p>
+                    </div>
+
+                    <button type="button" onclick="transferCalculationToForm()"
+                            class="w-full py-4 px-6 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 text-slateDark-950 font-extrabold text-base shadow-lg shadow-amberBrand-500/20 transition-all">
+                        Отправить этот расчёт в заявку
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. ЭТАПЫ РАБОТЫ (5 ШАГОВ)
+    ====================================================================== -->
+    <section id="stages" class="py-16 sm:py-20 bg-slateDark-950 border-b border-slateDark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-amberBrand-400">Порядок выполнения</span>
+                <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-white mt-1">
+                    5 этапов работы на вашем объекте
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-5 gap-5">
+                <!-- Этап 1 -->
+                <div class="bg-slateDark-900 p-6 rounded-2xl border border-slateDark-800">
+                    <div class="w-10 h-10 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black flex items-center justify-center mb-4">
+                        01
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Выезд на участок в Донецке и замер</h3>
+                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                        Осматриваем участок, определяем перепады высот, направление стока воды и объём подготовительных работ.
+                    </p>
+                </div>
+
+                <!-- Этап 2 -->
+                <div class="bg-slateDark-900 p-6 rounded-2xl border border-slateDark-800">
+                    <div class="w-10 h-10 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black flex items-center justify-center mb-4">
+                        02
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Составление точной сметы и согласование материалов</h3>
+                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                        Фиксируем стоимость работ, рассчитываем количество плитки, поребриков, щебня, песка и цемента.
+                    </p>
+                </div>
+
+                <!-- Этап 3 -->
+                <div class="bg-slateDark-900 p-6 rounded-2xl border border-slateDark-800">
+                    <div class="w-10 h-10 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black flex items-center justify-center mb-4">
+                        03
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Земляные работы, установка поребриков и подготовка основания</h3>
+                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                        Вынимаем грунт, ставим поребрики на бетон, стелим геотекстиль и послойно трамбуем щебень виброплитой.
+                    </p>
+                </div>
+
+                <!-- Этап 4 -->
+                <div class="bg-slateDark-900 p-6 rounded-2xl border border-slateDark-800">
+                    <div class="w-10 h-10 rounded-xl bg-amberBrand-500/15 text-amberBrand-400 font-display font-black flex items-center justify-center mb-4">
+                        04
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Укладка ФЭМ, подрезка и заполнение швов</h3>
+                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                        Выравниваем слой гарцовки, укладываем плитку по выбранному рисунку, выполняем аккуратную подрезку и просыпаем швы.
+                    </p>
+                </div>
+
+                <!-- Этап 5 -->
+                <div class="bg-slateDark-900 p-6 rounded-2xl border border-amberBrand-500/50">
+                    <div class="w-10 h-10 rounded-xl bg-amberBrand-500 text-slateDark-950 font-display font-black flex items-center justify-center mb-4">
+                        05
+                    </div>
+                    <h3 class="font-bold text-white text-base mb-2">Виброусадка плитки и сдача чистого объекта</h3>
+                    <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+                        Проводим финальное уплотнение покрытия виброплитой с защитным ковриком, убираем строительный мусор и сдаём работу.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. БЛОК ЗАЯВКИ И КОНТАКТЫ
+    ====================================================================== -->
+    <section id="contacts" class="py-16 sm:py-20 bg-slateDark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Левая колонка: Контакты -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-amberBrand-400">Свяжитесь с нами</span>
+                    <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-black text-white leading-tight">
+                        Закажите расчёт стоимости и выезд мастера в Донецке
+                    </h2>
+                    <p class="text-zinc-300 text-base leading-relaxed">
+                        Оставьте заявку на сайте, позвоните по телефону или напишите нам напрямую в Telegram — проконсультируем по материалам и согласуем время выезда на участок.
+                    </p>
+
+                    <div class="space-y-4 pt-2">
+                        <!-- Город -->
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-slateDark-800 text-amberBrand-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-zinc-400">Город работы:</div>
+                                <div class="text-base font-bold text-white">г. Донецк (выезд по всем районам города)</div>
+                            </div>
+                        </div>
+
+                        <!-- Телефон -->
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-slateDark-800 text-amberBrand-400 flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-zinc-400">Телефон:</div>
+                                <a href="tel:+79493836433" class="text-xl font-extrabold text-white hover:text-amberBrand-400 transition-colors">
+                                    +7 (949) 383-64-33
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Telegram -->
+                        <div class="flex items-start gap-3.5">
+                            <div class="w-11 h-11 rounded-xl bg-slateDark-800 text-[#229ED9] flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs text-zinc-400">Telegram:</div>
+                                <a href="https://t.me/v1_rc" target="_blank" rel="noopener noreferrer"
+                                   class="inline-flex items-center gap-2 mt-1 px-4 py-2 rounded-xl bg-[#229ED9] hover:bg-[#1e8cc0] text-white font-bold text-sm transition-colors">
+                                    Написать в Telegram
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка: Форма заявки с отправкой в Telegram-бот -->
+                <div id="lead-form" class="lg:col-span-7 scroll-mt-24">
+                    <form id="leadForm" class="bg-slateDark-950 border border-slateDark-800 rounded-2xl p-6 sm:p-8 space-y-5 shadow-2xl">
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-white">Оставить заявку на расчёт</h3>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="clientName" class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+                                    Ваше имя *
+                                </label>
+                                <input type="text" id="clientName" name="name" required placeholder="Например, Александр"
+                                       class="w-full px-4 py-3.5 rounded-xl bg-slateDark-800 border border-slateDark-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberBrand-500">
+                            </div>
+
+                            <div>
+                                <label for="clientPhone" class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+                                    Телефон *
+                                </label>
+                                <input type="tel" id="clientPhone" name="phone" required placeholder="+7 (949) ___-__-__"
+                                       class="w-full px-4 py-3.5 rounded-xl bg-slateDark-800 border border-slateDark-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberBrand-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="clientComment" class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+                                Площадь / комментарий
+                            </label>
+                            <textarea id="clientComment" name="comment" rows="3" placeholder="Укажите примерную площадь участка, район Донецка или пожелания по работам"
+                                      class="w-full px-4 py-3 rounded-xl bg-slateDark-800 border border-slateDark-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberBrand-500"></textarea>
+                        </div>
+
+                        <div>
+                            <span class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-2">
+                                Предпочтительный способ связи
+                            </span>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="contactMethod" value="Звонок по телефону" class="peer sr-only" checked>
+                                    <div class="py-3 px-4 rounded-xl bg-slateDark-800 border border-slateDark-700 peer-checked:border-amberBrand-500 peer-checked:bg-amberBrand-500/15 text-center text-sm font-bold text-white transition-all">
+                                        Звонок по телефону
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="contactMethod" value="Написать в Telegram" class="peer sr-only">
+                                    <div class="py-3 px-4 rounded-xl bg-slateDark-800 border border-slateDark-700 peer-checked:border-amberBrand-500 peer-checked:bg-amberBrand-500/15 text-center text-sm font-bold text-white transition-all">
+                                        Написать в Telegram
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Статус отправки заявки -->
+                        <div id="formStatusMessage" class="hidden p-4 rounded-xl text-sm font-medium leading-relaxed"></div>
+
+                        <button type="submit" id="submitBtn"
+                                class="w-full py-4 px-6 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 disabled:opacity-60 disabled:cursor-not-allowed text-slateDark-950 font-extrabold text-base shadow-lg shadow-amberBrand-500/20 transition-all">
+                            Отправить заявку
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         ПОДВАЛ САЙТА
+    ====================================================================== -->
+    <footer class="bg-slateDark-950 border-t border-slateDark-800 py-8 text-zinc-500 text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>© 2026 ФЭМ ДОНЕЦК — Укладка тротуарной плитки в Донецке.</div>
+            <div class="flex items-center gap-5">
+                <a href="tel:+79493836433" class="hover:text-zinc-300 transition-colors">+7 (949) 383-64-33</a>
+                <a href="https://t.me/v1_rc" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-300 transition-colors">Написать в Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         МОДАЛЬНОЕ ОКНО ДЛЯ ЗИМНЕЙ АКЦИИ
+    ====================================================================== -->
+    <div id="promoModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-slateDark-950 border border-amberBrand-500/50 rounded-2xl max-w-md w-full p-6 sm:p-7 relative shadow-2xl">
+            <button type="button" id="closePromoModal" aria-label="Закрыть"
+                    class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 text-zinc-300 hover:text-white flex items-center justify-center text-xl font-bold">
+                ×
+            </button>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amberBrand-500/15 text-amberBrand-400 text-xs font-extrabold mb-3">
+                Зимняя акция • 1 дек — 15 мар
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-black text-white mb-2">
+                Забронировать скидку и очередь
+            </h3>
+            <p class="text-sm text-zinc-400 mb-5">
+                Оставьте имя и телефон — заявка сразу уйдёт мастеру в Telegram, зафиксируем скидку и приоритет на весну.
+            </p>
+            <form id="promoForm" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-1.5">Ваше имя *</label>
+                    <input type="text" id="promoName" required placeholder="Например, Александр"
+                           class="w-full px-4 py-3 rounded-xl bg-slateDark-800 border border-slateDark-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberBrand-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-1.5">Телефон *</label>
+                    <input type="tel" id="promoPhone" required placeholder="+7 (949) ___-__-__"
+                           class="w-full px-4 py-3 rounded-xl bg-slateDark-800 border border-slateDark-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberBrand-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-zinc-400 mb-1.5">Площадь / район Донецка</label>
+                    <input type="text" id="promoNote" placeholder="Например: 60 м², Калининский район"
+                           class="w-full px-4 py-3 rounded-xl bg-slateDark-800 border border-slateDark-700 text-white placeholder-zinc-500 focus:outline-none focus:border-amberBrand-500">
+                </div>
+                <div id="promoStatusMessage" class="hidden p-3.5 rounded-xl text-sm font-medium"></div>
+                <button type="submit" id="promoSubmitBtn"
+                        class="w-full py-3.5 px-6 rounded-xl bg-amberBrand-500 hover:bg-amberBrand-600 text-slateDark-950 font-extrabold text-base shadow-lg shadow-amberBrand-500/20 transition-all">
+                    Подтвердить бронь
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT: КАЛЬКУЛЯТОР, МОДАЛЬНОЕ ОКНО И ОТПРАВКА В TELEGRAM
+    ====================================================================== -->
+    <script>
+        const BOT_TOKEN = '9202539429:AAG0wpNt-HTxzd6xp5v7PSyM_oxAnW6Qi7Y';
+        const CHAT_ID = '2050880356';
+
+        const PRICING = {
+            baseTypes: {
+                ready: { name: 'Только укладка', rate: 1500 },
+                car:   { name: 'Под ключ (с плиткой)', rate: 3700 }
+            },
+            curbRate: 1000,
+            demolitionRate: 350
+        };
+
+        // Мобильное меню
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+            document.querySelectorAll('.mobile-link').forEach(link => {
+                link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+            });
+        }
+
+        // Модальное окно для кнопки «Забронировать скидку и очередь»
+        const promoModal = document.getElementById('promoModal');
+        const closePromoModal = document.getElementById('closePromoModal');
+
+        function openPromoModal() {
+            if (promoModal) promoModal.classList.remove('hidden');
+        }
+        function hidePromoModal() {
+            if (promoModal) promoModal.classList.add('hidden');
+        }
+        if (closePromoModal) closePromoModal.addEventListener('click', hidePromoModal);
+        if (promoModal) {
+            promoModal.addEventListener('click', (e) => {
+                if (e.target === promoModal) hidePromoModal();
+            });
+        }
+
+        // Универсальная функция для кнопок в прайсе и зимней акции
+        function selectServiceAndScroll(serviceName) {
+            if (serviceName && serviceName.includes('зимней акции')) {
+                openPromoModal();
+                return;
+            }
+            const commentField = document.getElementById('clientComment');
+            const leadFormBlock = document.getElementById('lead-form');
+            if (commentField) {
+                commentField.value = 'Интересует: ' + serviceName;
+            }
+            if (leadFormBlock) {
+                leadFormBlock.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Калькулятор
+        const areaInput = document.getElementById('areaInput');
+        const areaSlider = document.getElementById('areaSlider');
+        const curbInput = document.getElementById('curbInput');
+        const curbSlider = document.getElementById('curbSlider');
+        const demolitionCheck = document.getElementById('demolitionCheck');
+        const baseRadios = document.querySelectorAll('input[name="baseType"]');
+
+        function formatRub(num) {
+            return num.toLocaleString('ru-RU') + ' руб.';
+        }
+
+        function calculateTotal() {
+            const area = Math.max(1, Number(areaInput.value) || 0);
+            const curb = Math.max(0, Number(curbInput.value) || 0);
+            const selectedBase = document.querySelector('input[name="baseType"]:checked')?.value || 'car';
+            const baseInfo = PRICING.baseTypes[selectedBase];
+            const isDemo = demolitionCheck.checked;
+
+            const baseCost = area * baseInfo.rate;
+            const curbCost = curb * PRICING.curbRate;
+            const demoCost = isDemo ? area * PRICING.demolitionRate : 0;
+            const total = baseCost + curbCost + demoCost;
+
+            document.getElementById('summaryArea').textContent = area + ' м²';
+            document.getElementById('summaryBase').textContent = `${baseInfo.name} (${baseInfo.rate.toLocaleString('ru-RU')} руб./м²)`;
+            document.getElementById('summaryBaseCost').textContent = formatRub(baseCost);
+            document.getElementById('summaryCurbMeters').textContent = curb;
+            document.getElementById('summaryCurbCost').textContent = formatRub(curbCost);
+            document.getElementById('summaryDemoCost').textContent = formatRub(demoCost);
+            document.getElementById('totalPriceDisplay').textContent = formatRub(total);
+
+            return { area, curb, baseInfo, isDemo, total };
+        }
+
+        areaInput.addEventListener('input', () => { areaSlider.value = areaInput.value; calculateTotal(); });
+        areaSlider.addEventListener('input', () => { areaInput.value = areaSlider.value; calculateTotal(); });
+        curbInput.addEventListener('input', () => { curbSlider.value = curbInput.value; calculateTotal(); });
+        curbSlider.addEventListener('input', () => { curbInput.value = curbSlider.value; calculateTotal(); });
+        demolitionCheck.addEventListener('change', calculateTotal);
+        baseRadios.forEach(r => r.addEventListener('change', calculateTotal));
+        calculateTotal();
+
+        // Перенос расчёта из калькулятора в форму заявки
+        function transferCalculationToForm() {
+            const calc = calculateTotal();
+            const commentField = document.getElementById('clientComment');
+            const leadFormBlock = document.getElementById('lead-form');
+            commentField.value =
+                `Расчёт с калькулятора: ${calc.area} м², ${calc.baseInfo.name}, поребрик ${calc.curb} пог. м` +
+                (calc.isDemo ? ', с демонтажем' : '') +
+                `. Итого: ${formatRub(calc.total)}`;
+            leadFormBlock.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Отправка сообщений в Telegram-бот
+        async function sendTelegramMessage(text, statusEl, btnEl, formEl) {
+            const origText = btnEl.textContent;
+            btnEl.disabled = true;
+            btnEl.textContent = 'Отправка...';
+            statusEl.className = 'p-4 rounded-xl text-sm font-medium bg-slateDark-800 text-zinc-300';
+            statusEl.classList.remove('hidden');
+            statusEl.textContent = 'Отправляем заявку мастеру...';
+
+            try {
+                const response = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        chat_id: CHAT_ID,
+                        text: text,
+                        parse_mode: 'HTML'
+                    })
+                });
+                const result = await response.json();
+                if (result.ok) {
+                    statusEl.className = 'p-4 rounded-xl text-sm font-medium bg-emerald-500/15 border border-emerald-500/40 text-emerald-300';
+                    statusEl.textContent = 'Заявка успешно отправлена! Мы свяжемся с вами в ближайшее время.';
+                    formEl.reset();
+                } else {
+                    throw new Error(result.description || 'Telegram API error');
+                }
+            } catch (err) {
+                statusEl.className = 'p-4 rounded-xl text-sm font-medium bg-red-500/15 border border-red-500/40 text-red-300';
+                statusEl.innerHTML = 'Не удалось отправить через сайт. Напишите напрямую в <a href="https://t.me/v1_rc" target="_blank" class="underline font-bold">Telegram</a> или позвоните <a href="tel:+79493836433" class="underline font-bold">+7 (949) 383-64-33</a>.';
+            } finally {
+                btnEl.disabled = false;
+                btnEl.textContent = origText;
+            }
+        }
+
+        // Отправка нижней основной формы
+        document.getElementById('leadForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value.trim();
+            const phone = document.getElementById('clientPhone').value.trim();
+            const comment = document.getElementById('clientComment').value.trim();
+            const contactMethod = document.querySelector('input[name="contactMethod"]:checked')?.value || 'Звонок';
+
+            const message =
+                `🧱 <b>Новая заявка с сайта (ФЭМ Донецк)</b>\n` +
+                `👤 <b>Имя:</b> ${name}\n` +
+                `📞 <b>Телефон:</b> ${phone}\n` +
+                `📲 <b>Способ связи:</b> ${contactMethod}\n` +
+                (comment ? `💬 <b>Комментарий:</b> ${comment}` : '');
+
+            sendTelegramMessage(
+                message,
+                document.getElementById('formStatusMessage'),
+                document.getElementById('submitBtn'),
+                this
+            );
+        });
+
+        // Отправка формы из окна «Забронировать скидку и очередь»
+        document.getElementById('promoForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const name = document.getElementById('promoName').value.trim();
+            const phone = document.getElementById('promoPhone').value.trim();
+            const note = document.getElementById('promoNote').value.trim();
+
+            const message =
+                `❄️ <b>БРОНЬ ПО ЗИМНЕЙ АКЦИИ (1 дек — 15 мар)</b>\n` +
+                `👤 <b>Имя:</b> ${name}\n` +
+                `📞 <b>Телефон:</b> ${phone}\n` +
+                (note ? `📐 <b>Участок / район:</b> ${note}` : '');
+
+            sendTelegramMessage(
+                message,
+                document.getElementById('promoStatusMessage'),
+                document.getElementById('promoSubmitBtn'),
+                this
+            );
+        });
+    </script>
+</body>
+</html>
